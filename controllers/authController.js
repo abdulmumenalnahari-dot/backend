@@ -40,7 +40,7 @@ const authController = {
         { expiresIn: '24h' }
       );
 
-      res.status(201).json({
+      res.status(200).json({
         message: 'تم إنشاء الحساب بنجاح',
         token
       });
