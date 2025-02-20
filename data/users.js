@@ -33,7 +33,7 @@ const users = [
     id: 5,
     username: "ali",
     email: "ali@example.com",
-    password: "$2a$10$YFXXqi9eJbOmG.FPQQw9.O1V1gckd3G6z1TRx.BLMqmFHvCbPFazO", // 123123
+    password: "$2a$12$leczlQZKRXkhFmqzVw54teVmc2lEJRev5W1Ae.X0V6Bg2UqTUhHpi", // 123123
     createdAt: "2024-02-15"
   }
 ];
