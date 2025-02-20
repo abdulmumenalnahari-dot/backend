@@ -67,7 +67,7 @@ const authController = {
 
       if (!isValidPassword) {
         return res.status(401).json({
-          message: 'اسم المستخدم أو كلمة المرور غير صحيحة'
+          message: 'كلمة المرور غير صحيحة'
         });
       }
 
