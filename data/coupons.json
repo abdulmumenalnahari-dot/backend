@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "code": "WELCOME10",
+    "type": "percentage",
+    "value": 10,
+    "minOrderAmount": 50,
+    "maxUses": 100,
+    "usedCount": 0,
+    "isActive": true,
+    "expiresAt": "2026-12-31"
+  },
+  {
+    "id": 2,
+    "code": "SAVE50",
+    "type": "fixed",
+    "value": 50,
+    "minOrderAmount": 200,
+    "maxUses": 50,
+    "usedCount": 0,
+    "isActive": true,
+    "expiresAt": "2026-12-31"
+  },
+  {
+    "id": 3,
+    "code": "VIP20",
+    "type": "percentage",
+    "value": 20,
+    "minOrderAmount": 300,
+    "maxUses": 20,
+    "usedCount": 0,
+    "isActive": true,
+    "expiresAt": "2026-12-31"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "fullName": "Ahmed Ali",
+    "username": "ahmed123",
+    "email": "ahmed@example.com",
+    "phone": "+966500000001",
+    "password": "$2a$10$XOPbrlUPQdwdJUpSrIF6X.LbE14qsMmKGhM1A8W9iqDOMJVF7M9V2",
+    "role": "admin",
+    "addresses": [],
+    "createdAt": "2024-01-15",
+    "walletBalance": 0
+  },
+  {
+    "id": 2,
+    "fullName": "Sara Ahmed",
+    "username": "sara_90",
+    "email": "sara@example.com",
+    "phone": "+971500000002",
+    "password": "$2a$10$8WjT.RDXaB1IRvXMI9eM.eYiyoXTBqMBH9uCz2q.WP1Qg6FPGWjPS",
+    "role": "customer",
+    "addresses": [],
+    "createdAt": "2024-01-20",
+    "walletBalance": 0
+  },
+  {
+    "id": 3,
+    "fullName": "Mohammed Ali",
+    "username": "mohammed_ali",
+    "email": "mohammed@example.com",
+    "phone": "+201000000003",
+    "password": "$2a$10$YFXXqi9eJbOmG.FPQQw9.O1V1gckd3G6z1TRx.BLMqmFHvCbPFazO",
+    "role": "customer",
+    "addresses": [],
+    "createdAt": "2024-02-01",
+    "walletBalance": 0
+  },
+  {
+    "id": 4,
+    "fullName": "Fatima Khaled",
+    "username": "fatima2024",
+    "email": "fatima@example.com",
+    "phone": "+96500000004",
+    "password": "$2a$10$YK0RxA9vRyZt.h8tVG0VY.Xf6UyGZFXk6jWnxF7gGKsUHgYqHg4Hy",
+    "role": "customer",
+    "addresses": [],
+    "createdAt": "2024-02-10",
+    "walletBalance": 0
+  },
+  {
+    "id": 5,
+    "fullName": "Ali Hassan",
+    "username": "ali",
+    "email": "ali@example.com",
+    "phone": "+96200000005",
+    "password": "$2a$12$leczlQZKRXkhFmqzVw54teVmc2lEJRev5W1Ae.X0V6Bg2UqTUhHpi",
+    "role": "super_admin",
+    "addresses": [],
+    "createdAt": "2024-02-15",
+    "walletBalance": 0
+  },
+  {
+    "id": 6,
+    "fullName": "محمد أحمد",
+    "username": "mohammed_99",
+    "email": "mohammed1@example.com",
+    "phone": "+966501234567",
+    "password": "$2a$10$WqekRXzq1qKBDwG6yJcRVOkGW7Kt317y3R3INYwTQ5Zgn15igKCuq",
+    "role": "customer",
+    "addresses": [],
+    "createdAt": "2024-02-20",
+    "walletBalance": 0
+  },
+  {
+    "id": 1781564508542,
+    "fullName": "أحمد محمد العلي",
+    "username": "ahmed1231",
+    "email": "ahmed1@test.com",
+    "phone": "0507654321",
+    "password": "$2a$10$RJb9e9S4ZbPoKS71pwqziuN3ODMl.a2qyUXh05CufkYdHlyrwH6km",
+    "role": "customer",
+    "addresses": [],
+    "createdAt": "2026-06-15",
+    "avatar": "http://localhost:3000/uploads/avatars/user-1781564508542.png"
+  }
+]

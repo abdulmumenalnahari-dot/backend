@@ -1,0 +1,1151 @@
+================================================================
+         دليل اختبار الـ API - Postman
+         Base URL: https://YOUR-APP.onrender.com
+================================================================
+
+╔══════════════════════════════════════════════════════════════╗
+║       كيف تستخدم الـ TOKEN في بوستمان - خطوة بخطوة        ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║  خطوة 1: سجل دخولك أولاً                                  ║
+║  ───────────────────────────────                            ║
+║  Method : POST                                               ║
+║  URL    : https://YOUR-APP.onrender.com/api/auth/login               ║
+║  Body → raw → JSON:                                          ║
+║  {                                                           ║
+║    "username": "ahmed123",                                   ║
+║    "password": "Test@1234"                                   ║
+║  }                                                           ║
+║  ← انسخ "accessToken" من الرد                              ║
+║                                                              ║
+║  خطوة 2: أضف الـ Token في كل طلب محمي                     ║
+║  ───────────────────────────────────────                    ║
+║  في بوستمان → تبويب "Authorization"                        ║
+║  Type  → اختر: Bearer Token                                 ║
+║  Token → الصق الـ accessToken هنا                          ║
+║                                                              ║
+║  أو يدوياً في تبويب "Headers":                             ║
+║  Key   : Authorization                                       ║
+║  Value : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6...            ║
+║          (ضع التوكن بعد كلمة Bearer مع مسافة)              ║
+║                                                              ║
+║  ⚠  لا تنسى: Bearer ثم مسافة ثم التوكن                    ║
+║  ✓  صح : Bearer eyJhbGci...                                 ║
+║  ✗  غلط: eyJhbGci... (بدون Bearer)                         ║
+║  ✗  غلط: Bearer  eyJhbGci... (مسافتين)                     ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ HEALTH CHECK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[1] فحص حالة السيرفر
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/health
+Body   : (لا يوجد)
+Expected:
+{
+  "status": "ok",
+  "timestamp": "2026-06-16T...",
+  "version": "1.0.0",
+  "lang": "ar"
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ AUTH - المصادقة  (/api/auth)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[2] تسجيل حساب جديد
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/auth/register
+Body (JSON):
+{
+  "fullName": "أحمد محمد",
+  "username": "ahmed123",
+  "email": "ahmed@test.com",
+  "phone": "0501234567",
+  "password": "Test@1234"
+}
+Expected (201):
+{
+  "message": "تم إنشاء الحساب بنجاح",
+  "accessToken": "eyJ...",
+  "refreshToken": "eyJ...",
+  "user": { "id": ..., "fullName": "أحمد محمد", "username": "ahmed123", "role": "customer" }
+}
+
+─────────────────────────────────────────────────────────────
+
+[3] تسجيل الدخول
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/auth/login
+Body (JSON):
+{
+  "username": "ahmed123",
+  "password": "Test@1234"
+}
+Expected (200):
+{
+  "message": "تم تسجيل الدخول بنجاح",
+  "accessToken": "eyJ...",
+  "refreshToken": "eyJ...",
+  "user": { "id": ..., "username": "ahmed123", "role": "customer" }
+}
+احفظ accessToken لاستخدامه في الطلبات التالية!
+
+─────────────────────────────────────────────────────────────
+
+[4] تجديد Access Token
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/auth/refresh-token
+Body (JSON):
+{
+  "refreshToken": "eyJ... (من الخطوة السابقة)"
+}
+Expected (200):
+{
+  "accessToken": "eyJ... (توكن جديد)"
+}
+
+─────────────────────────────────────────────────────────────
+
+[5] تسجيل الخروج
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/auth/logout
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body   : (لا يوجد)
+Expected (200):
+{
+  "message": "تم تسجيل الخروج بنجاح"
+}
+
+─────────────────────────────────────────────────────────────
+
+[6] جلب الملف الشخصي
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/auth/profile
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200):
+{
+  "id": ...,
+  "fullName": "أحمد محمد",
+  "username": "ahmed123",
+  "email": "ahmed@test.com",
+  "phone": "0501234567",
+  "role": "customer",
+  "addresses": []
+}
+
+─────────────────────────────────────────────────────────────
+
+[7] تحديث الملف الشخصي
+Method : PUT
+URL    : https://YOUR-APP.onrender.com/api/auth/profile
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "fullName": "أحمد محمد العلي",
+  "phone": "0507654321"
+}
+Expected (200):
+{
+  "message": "تم تحديث الملف الشخصي بنجاح",
+  "user": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[8] رفع صورة شخصية (Avatar)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/auth/avatar
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body   : form-data → Key: avatar | Type: File | Value: (اختر صورة)
+Expected (200):
+{
+  "message": "تم تحديث الصورة الشخصية بنجاح",
+  "avatar": "https://YOUR-APP.onrender.com/uploads/avatars/..."
+}
+
+─────────────────────────────────────────────────────────────
+
+[9] إضافة عنوان شحن
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/auth/addresses
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "label": "المنزل",
+  "fullName": "أحمد محمد",
+  "phone": "0501234567",
+  "country": "المملكة العربية السعودية",
+  "city": "الرياض",
+  "district": "النزهة",
+  "street": "شارع الملك فهد",
+  "buildingNo": "12",
+  "postalCode": "11564",
+  "isDefault": true
+}
+Expected (201):
+{
+  "message": "تم إضافة العنوان بنجاح",
+  "address": { "id": ..., "label": "المنزل", ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[10] تحديث عنوان شحن
+Method : PUT
+URL    : https://YOUR-APP.onrender.com/api/auth/addresses/<addressId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "city": "جدة",
+  "street": "شارع الأمير محمد"
+}
+Expected (200):
+{
+  "message": "تم تحديث العنوان بنجاح",
+  "address": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[11] حذف عنوان شحن
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/auth/addresses/<addressId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200):
+{
+  "message": "تم حذف العنوان بنجاح"
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ PRODUCTS - المنتجات  (/api/products)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[12] جلب جميع المنتجات (مع فلترة)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/products?page=1&limit=12&sort=price_asc
+Expected (200):
+{
+  "data": [...],
+  "pagination": { "total": ..., "page": 1, "limit": 12, "totalPages": ... }
+}
+فلاتر إضافية: &category=shoes&minPrice=50&maxPrice=500&minRating=4&inStock=true&search=nike
+
+─────────────────────────────────────────────────────────────
+
+[13] جلب المنتجات المميزة
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/products/featured
+Expected (200): [ { "id": ..., "name": ..., ... }, ... ]
+
+─────────────────────────────────────────────────────────────
+
+[14] البحث عن منتج
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/products/search?query=حذاء
+Expected (200):
+{
+  "results": [...],
+  "total": ...
+}
+
+─────────────────────────────────────────────────────────────
+
+[15] جلب منتج بالـ ID
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/products/<productId>
+Expected (200): { "id": ..., "name": ..., "price": ..., "variants": [...] }
+
+─────────────────────────────────────────────────────────────
+
+[16] جلب المنتجات ذات الصلة
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/products/<productId>/related
+Expected (200): [ { ... }, { ... } ]
+
+─────────────────────────────────────────────────────────────
+
+[17] رفع صور لمنتج (Admin)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/products/<productId>/images
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body   : form-data → Key: images | Type: File | Value: (اختر صور متعددة، حتى 10)
+Expected (200): { "message": "...", "images": [...] }
+
+─────────────────────────────────────────────────────────────
+
+[18] حذف صورة من منتج (Admin)
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/products/<productId>/images
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "imageUrl": "https://YOUR-APP.onrender.com/uploads/..."
+}
+Expected (200): { "message": "تم حذف الصورة" }
+
+─────────────────────────────────────────────────────────────
+
+[19] تحديث مخزون متغير (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/products/<productId>/variants/<variantId>/stock
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "stock": 50
+}
+Expected (200): { "message": "تم تحديث المخزون" }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ CATEGORIES - الأقسام  (/api/categories)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[20] جلب جميع الأقسام
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/categories
+Expected (200): [ { "id": ..., "name": ..., "image": ... }, ... ]
+
+─────────────────────────────────────────────────────────────
+
+[21] جلب قسم بالـ ID
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/categories/<categoryId>
+Expected (200): { "id": ..., "name": ..., "description": ... }
+
+─────────────────────────────────────────────────────────────
+
+[22] جلب منتجات قسم معين
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/categories/<categoryName>/products
+Expected (200): [ { "id": ..., "name": ..., ... }, ... ]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ CAROUSEL - الشرائح الإعلانية  (/api/carousel)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[23] جلب الشرائح الإعلانية
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/carousel
+Expected (200): [ { "id": ..., "image": ..., "title": ..., "link": ... }, ... ]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ COUNTRIES - الدول  (/api/countries)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[24] جلب قائمة الدول
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/countries
+Expected (200): [ { "code": "SA", "name": "المملكة العربية السعودية", ... }, ... ]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ CURRENCY - العملات  (/api/currency)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[25] جلب جميع العملات
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/currency?lang=ar
+Expected (200):
+{
+  "baseCurrency": "SAR",
+  "lastUpdated": "...",
+  "currencies": [ { "code": "USD", "symbol": "$", "name": "دولار أمريكي", "rate": ... }, ... ]
+}
+
+─────────────────────────────────────────────────────────────
+
+[26] تحويل عملة
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/currency/convert?amount=100&from=SAR&to=USD&lang=ar
+Expected (200):
+{
+  "from": { "code": "SAR", "amount": 100 },
+  "to": { "code": "USD", "amount": 26.67 },
+  "rate": 0.2667
+}
+
+─────────────────────────────────────────────────────────────
+
+[27] تحويل مبالغ متعددة (Bulk)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/currency/bulk
+Body (JSON):
+{
+  "to": "USD",
+  "amounts": [100, 250, 430]
+}
+Expected (200):
+{
+  "currency": "USD",
+  "results": [
+    { "original": 100, "converted": 26.67, "currency": "USD" },
+    { "original": 250, "converted": 66.68, "currency": "USD" },
+    { "original": 430, "converted": 114.68, "currency": "USD" }
+  ]
+}
+
+─────────────────────────────────────────────────────────────
+
+[28] تحديث أسعار الصرف (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/currency/rates
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "rates": {
+    "USD": 0.2667,
+    "EUR": 0.2452
+  }
+}
+Expected (200):
+{
+  "message": "تم تحديث أسعار الصرف",
+  "lastUpdated": "2026-06-16",
+  "updatedCount": 2
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ WISHLIST - المفضلة  (/api/wishlist)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[29] جلب المفضلة
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/wishlist
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "items": [...], "total": ... }
+
+─────────────────────────────────────────────────────────────
+
+[30] إضافة/حذف منتج من المفضلة (Toggle)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/wishlist/<productId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body   : (لا يوجد)
+Expected (200):
+{ "message": "تم إضافة المنتج للمفضلة" }
+  أو
+{ "message": "تم حذف المنتج من المفضلة" }
+
+─────────────────────────────────────────────────────────────
+
+[31] مسح المفضلة بالكامل
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/wishlist
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "message": "تم مسح المفضلة" }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ CART - سلة التسوق  (/api/cart)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[32] جلب السلة
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/cart
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200):
+{
+  "items": [
+    {
+      "productId": ...,
+      "variantId": "...",
+      "quantity": 2,
+      "product": { "id": ..., "name": ..., "price": 150 },
+      "variant": { "color": "أسود", "size": "42", "stock": 10 },
+      "lineTotal": 300
+    }
+  ],
+  "subtotal": 300,
+  "itemCount": 2
+}
+
+─────────────────────────────────────────────────────────────
+
+[33] إضافة منتج للسلة
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/cart
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "productId": 1,
+  "variantId": "1-v0",
+  "quantity": 2
+}
+Expected (201):
+{
+  "message": "تمت الإضافة للسلة",
+  "cart": { "items": [...], "subtotal": ..., "itemCount": ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[34] تحديث كمية منتج في السلة
+Method : PUT
+URL    : https://YOUR-APP.onrender.com/api/cart/<productId>/<variantId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "quantity": 3
+}
+Expected (200):
+{
+  "message": "تم تحديث الكمية",
+  "cart": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[35] حذف منتج من السلة
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/cart/<productId>/<variantId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200):
+{
+  "message": "تم حذف المنتج من السلة",
+  "cart": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[36] مسح السلة بالكامل
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/cart/clear
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "message": "تم مسح السلة" }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ORDERS - الطلبات  (/api/orders)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[37] معاينة الفاتورة قبل الدفع
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/orders/preview
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "couponCode": "SAVE10",
+  "shippingMethod": "standard"
+}
+Expected (200):
+{
+  "items": [...],
+  "invoice": {
+    "subtotal": 300,
+    "discount": 30,
+    "shippingFee": 15,
+    "vatAmount": 40.5,
+    "total": 325.5,
+    "currency": "SAR"
+  },
+  "walletBalance": 500,
+  "walletSufficient": true
+}
+
+─────────────────────────────────────────────────────────────
+
+[38] التحقق من كوبون خصم
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/orders/validate-coupon
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "couponCode": "SAVE10",
+  "subtotal": 300
+}
+Expected (200):
+{
+  "valid": true,
+  "coupon": { "code": "SAVE10", "type": "percentage", "value": 10 },
+  "discount": 30,
+  "message": "تم تطبيق الخصم: 30 ريال"
+}
+
+─────────────────────────────────────────────────────────────
+
+[39] إتمام الطلب (Checkout)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/orders/checkout
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "couponCode": "SAVE10",
+  "shippingMethod": "standard",
+  "paymentMethod": "wallet",
+  "shippingAddressId": <addressId>
+}
+ملاحظة: paymentMethod يمكن أن يكون "wallet" أو "card_simulation"
+Expected (201):
+{
+  "message": "تم إتمام الطلب بنجاح",
+  "order": {
+    "id": ...,
+    "orderNumber": "ORD-20260616-1234",
+    "status": "pending",
+    "invoice": { "total": 325.5, ... },
+    "createdAt": "..."
+  }
+}
+
+─────────────────────────────────────────────────────────────
+
+[40] جلب طلباتي
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/orders/my-orders?page=1&limit=10
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200):
+{
+  "data": [ { "id": ..., "orderNumber": "ORD-...", "status": "pending", ... } ],
+  "pagination": { "total": ..., "page": 1 }
+}
+
+─────────────────────────────────────────────────────────────
+
+[41] جلب تفاصيل طلب محدد
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/orders/my-orders/<orderId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "id": ..., "orderNumber": ..., "items": [...], "invoice": {...}, "status": "pending" }
+
+─────────────────────────────────────────────────────────────
+
+[42] طلب استرجاع منتج
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/orders/my-orders/<orderId>/return
+Header : Authorization: Bearer <ACCESS_TOKEN>
+ملاحظة: يعمل فقط إذا كان status = "delivered"
+Body (JSON):
+{
+  "reason": "المنتج لا يطابق الوصف",
+  "items": "all"
+}
+Expected (201):
+{
+  "message": "تم تقديم طلب الإرجاع بنجاح. سيتم مراجعته من الإدارة",
+  "returnRequest": { "status": "pending", "reason": "...", "requestedAt": "..." }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ WALLET - المحفظة  (/api/wallet)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[43] جلب رصيد المحفظة وسجل الحركات
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/wallet
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200):
+{
+  "balance": 500,
+  "currency": "SAR",
+  "transactions": [ { "id": ..., "type": "deposit_approved", "amount": 500, ... } ]
+}
+
+─────────────────────────────────────────────────────────────
+
+[44] طلب شحن المحفظة
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/wallet/deposit/request
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "amount": 500,
+  "paymentMethod": "bank_transfer",
+  "referenceNumber": "TXN-20260616-001"
+}
+Expected (201):
+{
+  "message": "تم إرسال طلب الشحن بنجاح. سيتم مراجعته من قبل الإدارة",
+  "transaction": { "id": ..., "type": "deposit_request", "status": "pending", ... }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ REVIEWS - التقييمات  (/api/reviews)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[45] جلب تقييمات منتج
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/reviews/product/<productId>?page=1&sort=newest
+Expected (200):
+{
+  "data": [ { "id": ..., "rating": 5, "comment": "...", "verifiedPurchase": true } ],
+  "stats": { "avgRating": 4.5, "totalReviews": 12, "ratingBreakdown": { "5": 8, "4": 4, ... } },
+  "pagination": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[46] إضافة تقييم
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/reviews/product/<productId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+ملاحظة: يتطلب أن يكون الطلب بحالة "delivered"
+Body (JSON):
+{
+  "rating": 5,
+  "title": "منتج رائع",
+  "comment": "جودة ممتازة وتوصيل سريع جداً، أنصح به بشدة"
+}
+Expected (201):
+{
+  "message": "تم نشر تقييمك بنجاح",
+  "review": { ... },
+  "newProductRating": 4.8
+}
+
+─────────────────────────────────────────────────────────────
+
+[47] تعديل تقييم
+Method : PUT
+URL    : https://YOUR-APP.onrender.com/api/reviews/<reviewId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body (JSON):
+{
+  "rating": 4,
+  "comment": "منتج جيد لكن التوصيل كان بطيئاً نوعاً ما"
+}
+Expected (200): { "message": "تم تحديث التقييم", "review": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[48] حذف تقييم
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/reviews/<reviewId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "message": "تم حذف التقييم" }
+
+─────────────────────────────────────────────────────────────
+
+[49] الإعجاب بتقييم
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/reviews/<reviewId>/like
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Body   : (لا يوجد)
+Expected (200): { "message": "شكراً على تقييمك للتقييم", "likes": 5 }
+
+─────────────────────────────────────────────────────────────
+
+[50] جلب تقييماتي
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/reviews/my-reviews
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "data": [...], "total": 3 }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ NOTIFICATIONS - الإشعارات  (/api/notifications)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[51] جلب إشعاراتي
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/notifications?page=1&unreadOnly=true
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200):
+{
+  "data": [ { "id": ..., "type": "order_placed", "message": "...", "isRead": false } ],
+  "unreadCount": 3,
+  "pagination": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[52] تعليم إشعار كمقروء
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/notifications/<notificationId>/read
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "message": "تم تعليم الإشعار كمقروء" }
+
+─────────────────────────────────────────────────────────────
+
+[53] تعليم كل الإشعارات كمقروءة
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/notifications/read-all
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "message": "تم تعليم 3 إشعار كمقروء" }
+
+─────────────────────────────────────────────────────────────
+
+[54] حذف إشعار
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/notifications/<notificationId>
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "message": "تم حذف الإشعار" }
+
+─────────────────────────────────────────────────────────────
+
+[55] حذف جميع الإشعارات المقروءة
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/notifications/clear-read
+Header : Authorization: Bearer <ACCESS_TOKEN>
+Expected (200): { "message": "تم حذف 5 إشعار مقروء" }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ADMIN - لوحة الإدارة  (/api/admin)
+ [يتطلب TOKEN لمستخدم بدور admin أو super_admin]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[56] إحصائيات لوحة التحكم
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/admin/dashboard
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200):
+{
+  "sales": { "total": 15000, "totalOrders": 45, "recentSales7Days": 3200 },
+  "ordersBreakdown": { "pending": 10, "delivered": 30, "cancelled": 5 },
+  "topProducts": [...],
+  "dailySales": [...],
+  "products": { "total": 120, "active": 115, "lowStock": 8 },
+  "users": { "total": 250, "newToday": 3, "roles": { "customer": 245, "admin": 5 } },
+  "wallet": { "pendingDeposits": 4, "totalUserBalances": 12500 }
+}
+
+─────────────────────────────────────────────────────────────
+
+[57] جلب المنتجات (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/admin/products?page=1&limit=20&isActive=true
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "data": [...], "pagination": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[58] إنشاء منتج جديد (Admin)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/admin/products
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "name": "حذاء رياضي نايكي",
+  "price": 350,
+  "comparePrice": 450,
+  "category": "shoes",
+  "description": "حذاء رياضي عالي الجودة مناسب لممارسة الرياضة اليومية",
+  "tags": ["shoes", "nike", "sport"],
+  "variants": [
+    { "color": "أسود", "colorHex": "#000000", "size": "42", "stock": 20, "sku": "NK-BLK-42" },
+    { "color": "أبيض", "colorHex": "#FFFFFF", "size": "43", "stock": 15, "sku": "NK-WHT-43" }
+  ]
+}
+Expected (201):
+{
+  "message": "تم إنشاء المنتج بنجاح",
+  "product": { "id": ..., "name": "حذاء رياضي نايكي", "isActive": true, ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[59] تحديث منتج (Admin)
+Method : PUT
+URL    : https://YOUR-APP.onrender.com/api/admin/products/<productId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "price": 320,
+  "isActive": true,
+  "description": "وصف محدث للمنتج"
+}
+Expected (200): { "message": "تم تحديث المنتج", "product": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[60] حذف منتج (حذف ناعم) (Admin)
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/admin/products/<productId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "message": "تم إخفاء المنتج بنجاح (حذف ناعم)" }
+
+─────────────────────────────────────────────────────────────
+
+[61] إضافة متغير لمنتج (Admin)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/admin/products/<productId>/variants
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "color": "أحمر",
+  "colorHex": "#FF0000",
+  "size": "44",
+  "stock": 10,
+  "sku": "NK-RED-44"
+}
+Expected (201): { "message": "تم إضافة المتغير", "variant": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[62] حذف متغير من منتج (Admin)
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/admin/products/<productId>/variants/<variantId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "message": "تم حذف المتغير" }
+
+─────────────────────────────────────────────────────────────
+
+[63] إنشاء قسم جديد (Admin)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/admin/categories
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "name": "إلكترونيات",
+  "description": "أجهزة إلكترونية وملحقاتها",
+  "image": "https://example.com/electronics.jpg"
+}
+Expected (201): { "message": "تم إنشاء القسم", "category": { "id": ..., "name": "إلكترونيات" } }
+
+─────────────────────────────────────────────────────────────
+
+[64] تحديث قسم (Admin)
+Method : PUT
+URL    : https://YOUR-APP.onrender.com/api/admin/categories/<categoryId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "name": "إلكترونيات وتقنية",
+  "description": "وصف محدث"
+}
+Expected (200): { "message": "تم تحديث القسم", "category": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[65] حذف قسم (Admin)
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/admin/categories/<categoryId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+ملاحظة: لن يعمل إذا كان هناك منتجات نشطة في القسم
+Expected (200): { "message": "تم حذف القسم بنجاح" }
+
+─────────────────────────────────────────────────────────────
+
+[66] جلب جميع الكوبونات (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/admin/coupons
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): [ { "id": ..., "code": "SAVE10", "type": "percentage", "value": 10, "isActive": true } ]
+
+─────────────────────────────────────────────────────────────
+
+[67] إنشاء كوبون خصم (Admin)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/admin/coupons
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "code": "WELCOME20",
+  "type": "percentage",
+  "value": 20,
+  "minOrderAmount": 100,
+  "maxUses": 500,
+  "expiresAt": "2027-12-31"
+}
+Expected (201):
+{
+  "message": "تم إنشاء الكوبون",
+  "coupon": { "id": ..., "code": "WELCOME20", "type": "percentage", "value": 20, "isActive": true }
+}
+
+─────────────────────────────────────────────────────────────
+
+[68] تفعيل/إيقاف كوبون (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/admin/coupons/<couponId>/toggle
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "message": "تم إيقاف الكوبون" } أو { "message": "تم تفعيل الكوبون" }
+
+─────────────────────────────────────────────────────────────
+
+[69] حذف كوبون (Admin)
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/admin/coupons/<couponId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "message": "تم حذف الكوبون" }
+
+─────────────────────────────────────────────────────────────
+
+[70] جلب جميع المستخدمين (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/admin/users?page=1&limit=20&role=customer
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "data": [...], "pagination": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[71] جلب مستخدم محدد (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/admin/users/<userId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "id": ..., "fullName": "...", "role": "customer", ... }
+
+─────────────────────────────────────────────────────────────
+
+[72] حظر/رفع حظر مستخدم (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/admin/users/<userId>/ban
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "reason": "انتهاك شروط الاستخدام"
+}
+Expected (200): { "message": "تم حظر المستخدم" } أو { "message": "تم رفع الحظر عن المستخدم" }
+
+─────────────────────────────────────────────────────────────
+
+[73] تعديل رصيد محفظة مستخدم (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/admin/users/<userId>/wallet
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "amount": 100,
+  "description": "مكافأة للعميل المميز"
+}
+Expected (200): { "message": "تم تعديل الرصيد", "newBalance": 600 }
+
+─────────────────────────────────────────────────────────────
+
+[74] تغيير دور مستخدم (Super Admin فقط)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/admin/users/<userId>/role
+Header : Authorization: Bearer <SUPER_ADMIN_TOKEN>
+Body (JSON):
+{
+  "role": "admin"
+}
+Expected (200): { "message": "تم تغيير دور المستخدم إلى admin", "newRole": "admin" }
+
+─────────────────────────────────────────────────────────────
+
+[75] جلب جميع الطلبات (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/orders?page=1&limit=20&status=pending
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "data": [...], "pagination": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[76] جلب طلب محدد (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/orders/<orderId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "id": ..., "orderNumber": "ORD-...", "status": "pending", ... }
+
+─────────────────────────────────────────────────────────────
+
+[77] تحديث حالة طلب (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/orders/<orderId>/status
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "status": "processing",
+  "note": "تم بدء تجهيز الطلب"
+}
+الحالات المتاحة: pending → processing → shipped → delivered → cancelled
+Expected (200): { "message": "تم تحديث حالة الطلب", "order": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[78] معالجة طلب استرجاع (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/orders/<orderId>/return/process
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "decision": "approved",
+  "note": "تم قبول الإرجاع"
+}
+Expected (200):
+{
+  "message": "تمت الموافقة على الإرجاع واسترداد المبلغ",
+  "order": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[79] جلب طلبات الإيداع المعلقة (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/wallet/admin/deposits/pending
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "pending": [...], "total": 4 }
+
+─────────────────────────────────────────────────────────────
+
+[80] الموافقة على طلب إيداع (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/wallet/admin/deposits/<transactionId>/approve
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "adminNote": "تم التحقق من الحوالة"
+}
+Expected (200):
+{
+  "message": "تمت الموافقة على الطلب وتم شحن المحفظة",
+  "newBalance": 1000,
+  "transaction": { ... }
+}
+
+─────────────────────────────────────────────────────────────
+
+[81] رفض طلب إيداع (Admin)
+Method : PATCH
+URL    : https://YOUR-APP.onrender.com/api/wallet/admin/deposits/<transactionId>/reject
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "reason": "رقم الحوالة غير صحيح"
+}
+Expected (200): { "message": "تم رفض طلب الشحن", "transaction": { ... } }
+
+─────────────────────────────────────────────────────────────
+
+[82] جلب جميع المعاملات (Admin)
+Method : GET
+URL    : https://YOUR-APP.onrender.com/api/wallet/admin/transactions?type=deposit_request&status=pending
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "data": [...], "total": ... }
+
+─────────────────────────────────────────────────────────────
+
+[83] إضافة شريحة إعلانية (Admin)
+Method : POST
+URL    : https://YOUR-APP.onrender.com/api/admin/carousel
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Body (JSON):
+{
+  "image": "https://example.com/banner.jpg",
+  "title": "تخفيضات الصيف",
+  "subtitle": "خصم حتى 50% على جميع المنتجات",
+  "link": "/sale"
+}
+Expected (201): { "message": "تم إضافة الشريحة", "slide": { "id": ..., ... } }
+
+─────────────────────────────────────────────────────────────
+
+[84] حذف شريحة إعلانية (Admin)
+Method : DELETE
+URL    : https://YOUR-APP.onrender.com/api/admin/carousel/<slideId>
+Header : Authorization: Bearer <ADMIN_TOKEN>
+Expected (200): { "message": "تم حذف الشريحة" }
+
+================================================================
+ ملاحظات مهمة:
+================================================================
+
+1. احفظ accessToken بعد تسجيل الدخول واستخدمه في جميع الطلبات المحمية
+2. لاختبار الـ Admin APIs: سجل دخول بمستخدم role = "admin" أو "super_admin"
+3. للتسلسل الصحيح للاختبار:
+   Register → Login → Add to Cart → Preview → Checkout → جلب الطلبات
+4. لاختبار التقييم: يجب أن تكون قد أنهيت طلباً وحالته "delivered"
+5. لاختبار الإرجاع: يجب أن تكون حالة الطلب "delivered"
+
+================================================================
+ رموز الأخطاء الشائعة:
+================================================================
+ 400 → بيانات ناقصة أو غير صحيحة
+ 401 → لا يوجد توكن أو منتهي
+ 403 → صلاحيات غير كافية
+ 404 → العنصر غير موجود
+ 429 → تجاوز حد الطلبات (Rate Limit)
+ 500 → خطأ في السيرفر
+
+================================================================
+
+

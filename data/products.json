@@ -1,0 +1,2711 @@
+[
+  {
+    "id": 1,
+    "name": "Luxury Watch",
+    "price": 299.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+    "category": "watches",
+    "description": "Premium stainless steel watch with automatic movement",
+    "rating": 4.7,
+    "reviews": 45,
+    "variants": [
+      {
+        "id": "1-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 13,
+        "sku": "SKU-1-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "watches"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 2,
+    "name": "Nike Air Force 1",
+    "price": 430,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+    "category": "shoes",
+    "description": "Classic Nike sneakers with modern comfort",
+    "rating": 4.5,
+    "reviews": 120,
+    "variants": [
+      {
+        "id": "2-أسود-7",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "7",
+        "stock": 38,
+        "sku": "SKU-2-أس-7"
+      },
+      {
+        "id": "2-أسود-8",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "8",
+        "stock": 24,
+        "sku": "SKU-2-أس-8"
+      },
+      {
+        "id": "2-أسود-9",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "9",
+        "stock": 27,
+        "sku": "SKU-2-أس-9"
+      },
+      {
+        "id": "2-أسود-10",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "10",
+        "stock": 16,
+        "sku": "SKU-2-أس-10"
+      },
+      {
+        "id": "2-أسود-11",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "11",
+        "stock": 34,
+        "sku": "SKU-2-أس-11"
+      },
+      {
+        "id": "2-أبيض-7",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "7",
+        "stock": 11,
+        "sku": "SKU-2-أب-7"
+      },
+      {
+        "id": "2-أبيض-8",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "8",
+        "stock": 47,
+        "sku": "SKU-2-أب-8"
+      },
+      {
+        "id": "2-أبيض-9",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "9",
+        "stock": 44,
+        "sku": "SKU-2-أب-9"
+      },
+      {
+        "id": "2-أبيض-10",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "10",
+        "stock": 35,
+        "sku": "SKU-2-أب-10"
+      },
+      {
+        "id": "2-أبيض-11",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "11",
+        "stock": 22,
+        "sku": "SKU-2-أب-11"
+      }
+    ],
+    "tags": [
+      "shoes"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 3,
+    "name": "4K Smart TV",
+    "price": 899.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1593784991095-a205069470b6"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1593784991095-a205069470b6",
+    "category": "electronics",
+    "description": "55-inch 4K Smart TV with HDR",
+    "rating": 4.6,
+    "reviews": 89,
+    "variants": [
+      {
+        "id": "3-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 46,
+        "sku": "SKU-3-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 4,
+    "name": "Wireless Earbuds",
+    "price": 199.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb",
+    "category": "electronics",
+    "description": "Premium wireless earbuds with noise cancellation",
+    "rating": 4.8,
+    "reviews": 230,
+    "variants": [
+      {
+        "id": "4-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 48,
+        "sku": "SKU-4-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 5,
+    "name": "Winter Jacket",
+    "price": 159.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+    "category": "clothing",
+    "description": "Warm and stylish winter jacket",
+    "rating": 4.6,
+    "reviews": 78,
+    "variants": [
+      {
+        "id": "5-أسود-S",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "S",
+        "stock": 8,
+        "sku": "SKU-5-أس-S"
+      },
+      {
+        "id": "5-أسود-M",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "M",
+        "stock": 19,
+        "sku": "SKU-5-أس-M"
+      },
+      {
+        "id": "5-أسود-L",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "L",
+        "stock": 20,
+        "sku": "SKU-5-أس-L"
+      },
+      {
+        "id": "5-أسود-XL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XL",
+        "stock": 47,
+        "sku": "SKU-5-أس-XL"
+      },
+      {
+        "id": "5-أبيض-S",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "S",
+        "stock": 7,
+        "sku": "SKU-5-أب-S"
+      },
+      {
+        "id": "5-أبيض-M",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "M",
+        "stock": 43,
+        "sku": "SKU-5-أب-M"
+      },
+      {
+        "id": "5-أبيض-L",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "L",
+        "stock": 11,
+        "sku": "SKU-5-أب-L"
+      },
+      {
+        "id": "5-أبيض-XL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XL",
+        "stock": 40,
+        "sku": "SKU-5-أب-XL"
+      }
+    ],
+    "tags": [
+      "clothing"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 6,
+    "name": "Designer Hoodie",
+    "price": 89.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1556821840-3a63f95609a7",
+    "category": "clothing",
+    "description": "Comfortable cotton blend hoodie",
+    "rating": 4.4,
+    "reviews": 156,
+    "variants": [
+      {
+        "id": "6-أسود-S",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "S",
+        "stock": 16,
+        "sku": "SKU-6-أس-S"
+      },
+      {
+        "id": "6-أسود-M",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "M",
+        "stock": 6,
+        "sku": "SKU-6-أس-M"
+      },
+      {
+        "id": "6-أسود-L",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "L",
+        "stock": 13,
+        "sku": "SKU-6-أس-L"
+      },
+      {
+        "id": "6-أسود-XL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XL",
+        "stock": 18,
+        "sku": "SKU-6-أس-XL"
+      },
+      {
+        "id": "6-أسود-XXL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XXL",
+        "stock": 54,
+        "sku": "SKU-6-أس-XXL"
+      },
+      {
+        "id": "6-أبيض-S",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "S",
+        "stock": 22,
+        "sku": "SKU-6-أب-S"
+      },
+      {
+        "id": "6-أبيض-M",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "M",
+        "stock": 28,
+        "sku": "SKU-6-أب-M"
+      },
+      {
+        "id": "6-أبيض-L",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "L",
+        "stock": 13,
+        "sku": "SKU-6-أب-L"
+      },
+      {
+        "id": "6-أبيض-XL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XL",
+        "stock": 50,
+        "sku": "SKU-6-أب-XL"
+      },
+      {
+        "id": "6-أبيض-XXL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XXL",
+        "stock": 44,
+        "sku": "SKU-6-أب-XXL"
+      }
+    ],
+    "tags": [
+      "clothing"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 7,
+    "name": "Smartphone",
+    "price": 999.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd",
+    "category": "electronics",
+    "description": "Latest flagship smartphone with advanced camera system",
+    "rating": 4.9,
+    "reviews": 320,
+    "variants": [
+      {
+        "id": "7-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 22,
+        "sku": "SKU-7-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 8,
+    "name": "Running Shoes",
+    "price": 129.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+    "category": "shoes",
+    "description": "Professional running shoes with superior comfort",
+    "rating": 4.7,
+    "reviews": 95,
+    "variants": [
+      {
+        "id": "8-أسود-7",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "7",
+        "stock": 42,
+        "sku": "SKU-8-أس-7"
+      },
+      {
+        "id": "8-أسود-8",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "8",
+        "stock": 45,
+        "sku": "SKU-8-أس-8"
+      },
+      {
+        "id": "8-أسود-9",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "9",
+        "stock": 53,
+        "sku": "SKU-8-أس-9"
+      },
+      {
+        "id": "8-أسود-10",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "10",
+        "stock": 50,
+        "sku": "SKU-8-أس-10"
+      },
+      {
+        "id": "8-أسود-11",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "11",
+        "stock": 29,
+        "sku": "SKU-8-أس-11"
+      },
+      {
+        "id": "8-أسود-12",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "12",
+        "stock": 31,
+        "sku": "SKU-8-أس-12"
+      },
+      {
+        "id": "8-أبيض-7",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "7",
+        "stock": 50,
+        "sku": "SKU-8-أب-7"
+      },
+      {
+        "id": "8-أبيض-8",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "8",
+        "stock": 23,
+        "sku": "SKU-8-أب-8"
+      },
+      {
+        "id": "8-أبيض-9",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "9",
+        "stock": 7,
+        "sku": "SKU-8-أب-9"
+      },
+      {
+        "id": "8-أبيض-10",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "10",
+        "stock": 22,
+        "sku": "SKU-8-أب-10"
+      },
+      {
+        "id": "8-أبيض-11",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "11",
+        "stock": 33,
+        "sku": "SKU-8-أب-11"
+      },
+      {
+        "id": "8-أبيض-12",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "12",
+        "stock": 43,
+        "sku": "SKU-8-أب-12"
+      }
+    ],
+    "tags": [
+      "shoes"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 9,
+    "name": "Leather Wallet",
+    "price": 49.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1627123424574-724758594e93",
+    "category": "accessories",
+    "description": "Genuine leather wallet with RFID protection",
+    "rating": 4.5,
+    "reviews": 67,
+    "variants": [
+      {
+        "id": "9-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 50,
+        "sku": "SKU-9-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "accessories"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 10,
+    "name": "Wireless Headphones",
+    "price": 249.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+    "category": "electronics",
+    "description": "Over-ear wireless headphones with premium sound",
+    "rating": 4.8,
+    "reviews": 183,
+    "variants": [
+      {
+        "id": "10-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 19,
+        "sku": "SKU-10-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 11,
+    "name": "Gaming Laptop",
+    "price": 1499.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1603302576837-37561b2e2302"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1603302576837-37561b2e2302",
+    "category": "electronics",
+    "description": "High-performance gaming laptop with RGB keyboard",
+    "rating": 4.7,
+    "reviews": 156,
+    "variants": [
+      {
+        "id": "11-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 37,
+        "sku": "SKU-11-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 12,
+    "name": "Designer Sunglasses",
+    "price": 179.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1572635196237-14b3f281503f",
+    "category": "accessories",
+    "description": "Premium UV protection sunglasses",
+    "rating": 4.4,
+    "reviews": 89,
+    "variants": [
+      {
+        "id": "12-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 20,
+        "sku": "SKU-12-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "accessories"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 13,
+    "name": "Denim Jacket",
+    "price": 89.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9",
+    "category": "clothing",
+    "description": "Classic denim jacket with modern fit",
+    "rating": 4.6,
+    "reviews": 112,
+    "variants": [
+      {
+        "id": "13-أسود-S",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "S",
+        "stock": 10,
+        "sku": "SKU-13-أس-S"
+      },
+      {
+        "id": "13-أسود-M",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "M",
+        "stock": 35,
+        "sku": "SKU-13-أس-M"
+      },
+      {
+        "id": "13-أسود-L",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "L",
+        "stock": 40,
+        "sku": "SKU-13-أس-L"
+      },
+      {
+        "id": "13-أسود-XL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XL",
+        "stock": 40,
+        "sku": "SKU-13-أس-XL"
+      },
+      {
+        "id": "13-أبيض-S",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "S",
+        "stock": 37,
+        "sku": "SKU-13-أب-S"
+      },
+      {
+        "id": "13-أبيض-M",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "M",
+        "stock": 45,
+        "sku": "SKU-13-أب-M"
+      },
+      {
+        "id": "13-أبيض-L",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "L",
+        "stock": 46,
+        "sku": "SKU-13-أب-L"
+      },
+      {
+        "id": "13-أبيض-XL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XL",
+        "stock": 52,
+        "sku": "SKU-13-أب-XL"
+      }
+    ],
+    "tags": [
+      "clothing"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 14,
+    "name": "Mechanical Keyboard",
+    "price": 129.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+    "category": "electronics",
+    "description": "RGB mechanical gaming keyboard with Cherry MX switches",
+    "rating": 4.8,
+    "reviews": 245,
+    "variants": [
+      {
+        "id": "14-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 16,
+        "sku": "SKU-14-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 15,
+    "name": "Sports Watch",
+    "price": 199.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+    "category": "watches",
+    "description": "Fitness tracking watch with heart rate monitor",
+    "rating": 4.5,
+    "reviews": 167,
+    "variants": [
+      {
+        "id": "15-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 16,
+        "sku": "SKU-15-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "watches"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 16,
+    "name": "Yoga Mat",
+    "price": 39.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1592432678016-e910b452f9a2"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2",
+    "category": "fitness",
+    "description": "Premium non-slip yoga mat with carrying strap",
+    "rating": 4.6,
+    "reviews": 89,
+    "variants": [
+      {
+        "id": "16-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 33,
+        "sku": "SKU-16-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "fitness"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 17,
+    "name": "Coffee Maker",
+    "price": 149.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1544552866-d3ed42536cfd"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1544552866-d3ed42536cfd",
+    "category": "appliances",
+    "description": "Programmable coffee maker with thermal carafe",
+    "rating": 4.7,
+    "reviews": 134,
+    "variants": [
+      {
+        "id": "17-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 17,
+        "sku": "SKU-17-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "appliances"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 18,
+    "name": "Leather Backpack",
+    "price": 129.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa",
+    "category": "accessories",
+    "description": "Vintage-style leather backpack with laptop compartment",
+    "rating": 4.8,
+    "reviews": 92,
+    "variants": [
+      {
+        "id": "18-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 42,
+        "sku": "SKU-18-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "accessories"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 19,
+    "name": "Smart Watch",
+    "price": 299.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1544117519-31a4b719223d"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1544117519-31a4b719223d",
+    "category": "electronics",
+    "description": "Advanced fitness tracking smartwatch",
+    "rating": 4.6,
+    "reviews": 278,
+    "variants": [
+      {
+        "id": "19-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 24,
+        "sku": "SKU-19-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 20,
+    "name": "Dress Shirt",
+    "price": 69.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c",
+    "category": "clothing",
+    "description": "Wrinkle-resistant cotton dress shirt",
+    "rating": 4.5,
+    "reviews": 156,
+    "variants": [
+      {
+        "id": "20-أسود-S",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "S",
+        "stock": 5,
+        "sku": "SKU-20-أس-S"
+      },
+      {
+        "id": "20-أسود-M",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "M",
+        "stock": 53,
+        "sku": "SKU-20-أس-M"
+      },
+      {
+        "id": "20-أسود-L",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "L",
+        "stock": 26,
+        "sku": "SKU-20-أس-L"
+      },
+      {
+        "id": "20-أسود-XL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XL",
+        "stock": 54,
+        "sku": "SKU-20-أس-XL"
+      },
+      {
+        "id": "20-أسود-XXL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XXL",
+        "stock": 7,
+        "sku": "SKU-20-أس-XXL"
+      },
+      {
+        "id": "20-أبيض-S",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "S",
+        "stock": 6,
+        "sku": "SKU-20-أب-S"
+      },
+      {
+        "id": "20-أبيض-M",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "M",
+        "stock": 12,
+        "sku": "SKU-20-أب-M"
+      },
+      {
+        "id": "20-أبيض-L",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "L",
+        "stock": 27,
+        "sku": "SKU-20-أب-L"
+      },
+      {
+        "id": "20-أبيض-XL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XL",
+        "stock": 44,
+        "sku": "SKU-20-أب-XL"
+      },
+      {
+        "id": "20-أبيض-XXL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XXL",
+        "stock": 15,
+        "sku": "SKU-20-أب-XXL"
+      }
+    ],
+    "tags": [
+      "clothing"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 21,
+    "name": "Bluetooth Speaker",
+    "price": 79.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589003077984-894e133dabab"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589003077984-894e133dabab",
+    "category": "electronics",
+    "description": "Waterproof portable Bluetooth speaker",
+    "rating": 4.7,
+    "reviews": 203,
+    "variants": [
+      {
+        "id": "21-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 7,
+        "sku": "SKU-21-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 22,
+    "name": "Tennis Racket",
+    "price": 159.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1617083277662-50db0c25f071"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1617083277662-50db0c25f071",
+    "category": "sports",
+    "description": "Professional grade tennis racket",
+    "rating": 4.6,
+    "reviews": 67,
+    "variants": [
+      {
+        "id": "22-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 18,
+        "sku": "SKU-22-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "sports"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 23,
+    "name": "Hiking Boots",
+    "price": 189.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9",
+    "category": "shoes",
+    "description": "Waterproof hiking boots with superior grip",
+    "rating": 4.8,
+    "reviews": 145,
+    "variants": [
+      {
+        "id": "23-أسود-7",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "7",
+        "stock": 40,
+        "sku": "SKU-23-أس-7"
+      },
+      {
+        "id": "23-أسود-8",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "8",
+        "stock": 36,
+        "sku": "SKU-23-أس-8"
+      },
+      {
+        "id": "23-أسود-9",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "9",
+        "stock": 15,
+        "sku": "SKU-23-أس-9"
+      },
+      {
+        "id": "23-أسود-10",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "10",
+        "stock": 35,
+        "sku": "SKU-23-أس-10"
+      },
+      {
+        "id": "23-أسود-11",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "11",
+        "stock": 7,
+        "sku": "SKU-23-أس-11"
+      },
+      {
+        "id": "23-أسود-12",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "12",
+        "stock": 47,
+        "sku": "SKU-23-أس-12"
+      },
+      {
+        "id": "23-أبيض-7",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "7",
+        "stock": 13,
+        "sku": "SKU-23-أب-7"
+      },
+      {
+        "id": "23-أبيض-8",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "8",
+        "stock": 52,
+        "sku": "SKU-23-أب-8"
+      },
+      {
+        "id": "23-أبيض-9",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "9",
+        "stock": 42,
+        "sku": "SKU-23-أب-9"
+      },
+      {
+        "id": "23-أبيض-10",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "10",
+        "stock": 49,
+        "sku": "SKU-23-أب-10"
+      },
+      {
+        "id": "23-أبيض-11",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "11",
+        "stock": 17,
+        "sku": "SKU-23-أب-11"
+      },
+      {
+        "id": "23-أبيض-12",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "12",
+        "stock": 37,
+        "sku": "SKU-23-أب-12"
+      }
+    ],
+    "tags": [
+      "shoes"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 24,
+    "name": "Digital Camera",
+    "price": 699.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+    "category": "electronics",
+    "description": "Mirrorless digital camera with 4K video",
+    "rating": 4.9,
+    "reviews": 189,
+    "variants": [
+      {
+        "id": "24-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 33,
+        "sku": "SKU-24-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 25,
+    "name": "Throw Blanket",
+    "price": 49.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6",
+    "category": "home",
+    "description": "Soft knit throw blanket",
+    "rating": 4.5,
+    "reviews": 234,
+    "variants": [
+      {
+        "id": "25-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 6,
+        "sku": "SKU-25-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "home"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 26,
+    "name": "Air Purifier",
+    "price": 199.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589405858862-2ac9cbb41321"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589405858862-2ac9cbb41321",
+    "category": "appliances",
+    "description": "HEPA air purifier with air quality monitor",
+    "rating": 4.7,
+    "reviews": 167,
+    "variants": [
+      {
+        "id": "26-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 24,
+        "sku": "SKU-26-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "appliances"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 27,
+    "name": "Golf Clubs Set",
+    "price": 899.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589363460779-cd717d2ed8fa"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589363460779-cd717d2ed8fa",
+    "category": "sports",
+    "description": "Complete set of professional golf clubs",
+    "rating": 4.8,
+    "reviews": 89,
+    "variants": [
+      {
+        "id": "27-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 53,
+        "sku": "SKU-27-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "sports"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 28,
+    "name": "Designer Belt",
+    "price": 89.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+    "category": "accessories",
+    "description": "Genuine leather designer belt",
+    "rating": 4.6,
+    "reviews": 123,
+    "variants": [
+      {
+        "id": "28-قياسي-S",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "S",
+        "stock": 43,
+        "sku": "SKU-28-قي-S"
+      },
+      {
+        "id": "28-قياسي-M",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "M",
+        "stock": 28,
+        "sku": "SKU-28-قي-M"
+      },
+      {
+        "id": "28-قياسي-L",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "L",
+        "stock": 42,
+        "sku": "SKU-28-قي-L"
+      },
+      {
+        "id": "28-قياسي-XL",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "XL",
+        "stock": 31,
+        "sku": "SKU-28-قي-XL"
+      }
+    ],
+    "tags": [
+      "accessories"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 29,
+    "name": "Robot Vacuum",
+    "price": 299.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589454174789-0ac8c8c0c6b7"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589454174789-0ac8c8c0c6b7",
+    "category": "appliances",
+    "description": "Smart robot vacuum with mapping technology",
+    "rating": 4.7,
+    "reviews": 256,
+    "variants": [
+      {
+        "id": "29-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 50,
+        "sku": "SKU-29-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "appliances"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 30,
+    "name": "Wireless Mouse",
+    "price": 49.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46",
+    "category": "electronics",
+    "description": "Ergonomic wireless mouse with precision tracking",
+    "rating": 4.5,
+    "reviews": 198,
+    "variants": [
+      {
+        "id": "30-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 22,
+        "sku": "SKU-30-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 31,
+    "name": "Silk Scarf",
+    "price": 59.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589351345928-f87c6940d4be"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589351345928-f87c6940d4be",
+    "category": "accessories",
+    "description": "Luxurious silk scarf with printed design",
+    "rating": 4.6,
+    "reviews": 78,
+    "variants": [
+      {
+        "id": "31-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 25,
+        "sku": "SKU-31-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "accessories"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 32,
+    "name": "Dumbbells Set",
+    "price": 149.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61",
+    "category": "fitness",
+    "description": "Adjustable dumbbells set with stand",
+    "rating": 4.8,
+    "reviews": 167,
+    "variants": [
+      {
+        "id": "32-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 13,
+        "sku": "SKU-32-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "fitness"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 33,
+    "name": "Desk Lamp",
+    "price": 39.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1534281368625-f738c6c8a456"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1534281368625-f738c6c8a456",
+    "category": "home",
+    "description": "LED desk lamp with adjustable brightness",
+    "rating": 4.5,
+    "reviews": 145,
+    "variants": [
+      {
+        "id": "33-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 20,
+        "sku": "SKU-33-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "home"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 34,
+    "name": "Rain Jacket",
+    "price": 129.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1545594861-3bef43ff2fc8"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1545594861-3bef43ff2fc8",
+    "category": "clothing",
+    "description": "Waterproof breathable rain jacket",
+    "rating": 4.7,
+    "reviews": 189,
+    "variants": [
+      {
+        "id": "34-أسود-S",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "S",
+        "stock": 41,
+        "sku": "SKU-34-أس-S"
+      },
+      {
+        "id": "34-أسود-M",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "M",
+        "stock": 34,
+        "sku": "SKU-34-أس-M"
+      },
+      {
+        "id": "34-أسود-L",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "L",
+        "stock": 24,
+        "sku": "SKU-34-أس-L"
+      },
+      {
+        "id": "34-أسود-XL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XL",
+        "stock": 16,
+        "sku": "SKU-34-أس-XL"
+      },
+      {
+        "id": "34-أبيض-S",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "S",
+        "stock": 37,
+        "sku": "SKU-34-أب-S"
+      },
+      {
+        "id": "34-أبيض-M",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "M",
+        "stock": 53,
+        "sku": "SKU-34-أب-M"
+      },
+      {
+        "id": "34-أبيض-L",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "L",
+        "stock": 17,
+        "sku": "SKU-34-أب-L"
+      },
+      {
+        "id": "34-أبيض-XL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XL",
+        "stock": 40,
+        "sku": "SKU-34-أب-XL"
+      }
+    ],
+    "tags": [
+      "clothing"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 35,
+    "name": "Gaming Mouse",
+    "price": 79.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1586349906319-47f6c1c8bd13"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1586349906319-47f6c1c8bd13",
+    "category": "electronics",
+    "description": "RGB gaming mouse with programmable buttons",
+    "rating": 4.8,
+    "reviews": 234,
+    "variants": [
+      {
+        "id": "35-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 53,
+        "sku": "SKU-35-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 36,
+    "name": "Portable Charger",
+    "price": 49.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1588156979435-379b9d365296"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1588156979435-379b9d365296",
+    "category": "electronics",
+    "description": "20000mAh portable power bank",
+    "rating": 4.6,
+    "reviews": 178,
+    "variants": [
+      {
+        "id": "36-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 32,
+        "sku": "SKU-36-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 37,
+    "name": "Dress Shoes",
+    "price": 159.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
+    "category": "shoes",
+    "description": "Classic leather dress shoes",
+    "rating": 4.7,
+    "reviews": 156,
+    "variants": [
+      {
+        "id": "37-أسود-7",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "7",
+        "stock": 47,
+        "sku": "SKU-37-أس-7"
+      },
+      {
+        "id": "37-أسود-8",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "8",
+        "stock": 29,
+        "sku": "SKU-37-أس-8"
+      },
+      {
+        "id": "37-أسود-9",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "9",
+        "stock": 6,
+        "sku": "SKU-37-أس-9"
+      },
+      {
+        "id": "37-أسود-10",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "10",
+        "stock": 25,
+        "sku": "SKU-37-أس-10"
+      },
+      {
+        "id": "37-أسود-11",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "11",
+        "stock": 12,
+        "sku": "SKU-37-أس-11"
+      },
+      {
+        "id": "37-أسود-12",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "12",
+        "stock": 34,
+        "sku": "SKU-37-أس-12"
+      },
+      {
+        "id": "37-أبيض-7",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "7",
+        "stock": 34,
+        "sku": "SKU-37-أب-7"
+      },
+      {
+        "id": "37-أبيض-8",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "8",
+        "stock": 16,
+        "sku": "SKU-37-أب-8"
+      },
+      {
+        "id": "37-أبيض-9",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "9",
+        "stock": 39,
+        "sku": "SKU-37-أب-9"
+      },
+      {
+        "id": "37-أبيض-10",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "10",
+        "stock": 17,
+        "sku": "SKU-37-أب-10"
+      },
+      {
+        "id": "37-أبيض-11",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "11",
+        "stock": 23,
+        "sku": "SKU-37-أب-11"
+      },
+      {
+        "id": "37-أبيض-12",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "12",
+        "stock": 26,
+        "sku": "SKU-37-أب-12"
+      }
+    ],
+    "tags": [
+      "shoes"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 38,
+    "name": "Smart Doorbell",
+    "price": 149.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1558589338-c29c2f7dc158"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1558589338-c29c2f7dc158",
+    "category": "electronics",
+    "description": "WiFi-enabled video doorbell",
+    "rating": 4.6,
+    "reviews": 145,
+    "variants": [
+      {
+        "id": "38-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 54,
+        "sku": "SKU-38-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 39,
+    "name": "Yoga Pants",
+    "price": 69.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1548663574-7e0ba0953d07"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1548663574-7e0ba0953d07",
+    "category": "clothing",
+    "description": "High-waisted yoga pants with pockets",
+    "rating": 4.8,
+    "reviews": 289,
+    "variants": [
+      {
+        "id": "39-أسود-XS",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XS",
+        "stock": 28,
+        "sku": "SKU-39-أس-XS"
+      },
+      {
+        "id": "39-أسود-S",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "S",
+        "stock": 33,
+        "sku": "SKU-39-أس-S"
+      },
+      {
+        "id": "39-أسود-M",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "M",
+        "stock": 39,
+        "sku": "SKU-39-أس-M"
+      },
+      {
+        "id": "39-أسود-L",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "L",
+        "stock": 15,
+        "sku": "SKU-39-أس-L"
+      },
+      {
+        "id": "39-أسود-XL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XL",
+        "stock": 11,
+        "sku": "SKU-39-أس-XL"
+      },
+      {
+        "id": "39-أبيض-XS",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XS",
+        "stock": 8,
+        "sku": "SKU-39-أب-XS"
+      },
+      {
+        "id": "39-أبيض-S",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "S",
+        "stock": 18,
+        "sku": "SKU-39-أب-S"
+      },
+      {
+        "id": "39-أبيض-M",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "M",
+        "stock": 5,
+        "sku": "SKU-39-أب-M"
+      },
+      {
+        "id": "39-أبيض-L",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "L",
+        "stock": 47,
+        "sku": "SKU-39-أب-L"
+      },
+      {
+        "id": "39-أبيض-XL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XL",
+        "stock": 51,
+        "sku": "SKU-39-أب-XL"
+      }
+    ],
+    "tags": [
+      "clothing"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 40,
+    "name": "Blender",
+    "price": 89.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1570222094114-d054a817e56b"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1570222094114-d054a817e56b",
+    "category": "appliances",
+    "description": "High-speed blender for smoothies",
+    "rating": 4.7,
+    "reviews": 198,
+    "variants": [
+      {
+        "id": "40-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 16,
+        "sku": "SKU-40-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "appliances"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 41,
+    "name": "Hiking Backpack",
+    "price": 129.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1580087256394-dc596e1c8f4f"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1580087256394-dc596e1c8f4f",
+    "category": "outdoor",
+    "description": "45L hiking backpack with rain cover",
+    "rating": 4.8,
+    "reviews": 167,
+    "variants": [
+      {
+        "id": "41-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 40,
+        "sku": "SKU-41-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "outdoor"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 42,
+    "name": "Table Lamp",
+    "price": 79.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c",
+    "category": "home",
+    "description": "Modern ceramic table lamp",
+    "rating": 4.5,
+    "reviews": 89,
+    "variants": [
+      {
+        "id": "42-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 11,
+        "sku": "SKU-42-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "home"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 43,
+    "name": "Wireless Keyboard",
+    "price": 99.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+    "category": "electronics",
+    "description": "Slim wireless keyboard with numeric pad",
+    "rating": 4.6,
+    "reviews": 145,
+    "variants": [
+      {
+        "id": "43-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 30,
+        "sku": "SKU-43-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 44,
+    "name": "Resistance Bands",
+    "price": 29.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1598289431512-b97b0917affc"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1598289431512-b97b0917affc",
+    "category": "fitness",
+    "description": "Set of 5 resistance bands with carrying case",
+    "rating": 4.7,
+    "reviews": 234,
+    "variants": [
+      {
+        "id": "44-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 54,
+        "sku": "SKU-44-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "fitness"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 45,
+    "name": "Leather Belt",
+    "price": 45.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+    "category": "accessories",
+    "description": "Classic leather belt with silver buckle",
+    "rating": 4.5,
+    "reviews": 123,
+    "variants": [
+      {
+        "id": "45-قياسي-S",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "S",
+        "stock": 53,
+        "sku": "SKU-45-قي-S"
+      },
+      {
+        "id": "45-قياسي-M",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "M",
+        "stock": 46,
+        "sku": "SKU-45-قي-M"
+      },
+      {
+        "id": "45-قياسي-L",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "L",
+        "stock": 39,
+        "sku": "SKU-45-قي-L"
+      },
+      {
+        "id": "45-قياسي-XL",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "XL",
+        "stock": 35,
+        "sku": "SKU-45-قي-XL"
+      }
+    ],
+    "tags": [
+      "accessories"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 46,
+    "name": "Smart Scale",
+    "price": 59.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1576351031277-e4326952c8ea"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1576351031277-e4326952c8ea",
+    "category": "fitness",
+    "description": "WiFi-enabled smart scale with body composition",
+    "rating": 4.6,
+    "reviews": 178,
+    "variants": [
+      {
+        "id": "46-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 36,
+        "sku": "SKU-46-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "fitness"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 47,
+    "name": "Running Shorts",
+    "price": 34.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589236753795-47c037dee2df"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589236753795-47c037dee2df",
+    "category": "clothing",
+    "description": "Quick-dry running shorts with liner",
+    "rating": 4.7,
+    "reviews": 156,
+    "variants": [
+      {
+        "id": "47-أسود-S",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "S",
+        "stock": 41,
+        "sku": "SKU-47-أس-S"
+      },
+      {
+        "id": "47-أسود-M",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "M",
+        "stock": 42,
+        "sku": "SKU-47-أس-M"
+      },
+      {
+        "id": "47-أسود-L",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "L",
+        "stock": 12,
+        "sku": "SKU-47-أس-L"
+      },
+      {
+        "id": "47-أسود-XL",
+        "color": "أسود",
+        "colorHex": "#1a1a1a",
+        "size": "XL",
+        "stock": 37,
+        "sku": "SKU-47-أس-XL"
+      },
+      {
+        "id": "47-أبيض-S",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "S",
+        "stock": 19,
+        "sku": "SKU-47-أب-S"
+      },
+      {
+        "id": "47-أبيض-M",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "M",
+        "stock": 38,
+        "sku": "SKU-47-أب-M"
+      },
+      {
+        "id": "47-أبيض-L",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "L",
+        "stock": 41,
+        "sku": "SKU-47-أب-L"
+      },
+      {
+        "id": "47-أبيض-XL",
+        "color": "أبيض",
+        "colorHex": "#ffffff",
+        "size": "XL",
+        "stock": 45,
+        "sku": "SKU-47-أب-XL"
+      }
+    ],
+    "tags": [
+      "clothing"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 48,
+    "name": "Desk Organizer",
+    "price": 24.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587838815366-463d7c28f90c"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587838815366-463d7c28f90c",
+    "category": "office",
+    "description": "Bamboo desk organizer with multiple compartments",
+    "rating": 4.5,
+    "reviews": 89,
+    "variants": [
+      {
+        "id": "48-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 12,
+        "sku": "SKU-48-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "office"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 49,
+    "name": "Water Bottle",
+    "price": 29.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1602143407151-7111542de6e8",
+    "category": "fitness",
+    "description": "Insulated stainless steel water bottle",
+    "rating": 4.8,
+    "reviews": 245,
+    "variants": [
+      {
+        "id": "49-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 52,
+        "sku": "SKU-49-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "fitness"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 50,
+    "name": "Wireless Charger",
+    "price": 39.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1586816879360-004f5b0c51e3"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1586816879360-004f5b0c51e3",
+    "category": "electronics",
+    "description": "Fast wireless charging pad",
+    "rating": 4.6,
+    "reviews": 167,
+    "variants": [
+      {
+        "id": "50-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 12,
+        "sku": "SKU-50-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 51,
+    "name": "Laptop Stand",
+    "price": 49.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587897773780-fe72528d8f48"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587897773780-fe72528d8f48",
+    "category": "office",
+    "description": "Adjustable aluminum laptop stand",
+    "rating": 4.7,
+    "reviews": 198,
+    "variants": [
+      {
+        "id": "51-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 8,
+        "sku": "SKU-51-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "office"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 52,
+    "name": "Fitness Tracker",
+    "price": 89.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1557935728-e6d1eaabe558"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1557935728-e6d1eaabe558",
+    "category": "electronics",
+    "description": "Slim fitness tracker with heart rate monitor",
+    "rating": 4.5,
+    "reviews": 234,
+    "variants": [
+      {
+        "id": "52-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 29,
+        "sku": "SKU-52-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 53,
+    "name": "Bath Towel Set",
+    "price": 59.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1583907659441-addbe699e921"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1583907659441-addbe699e921",
+    "category": "home",
+    "description": "Luxury cotton bath towel set of 4",
+    "rating": 4.6,
+    "reviews": 145,
+    "variants": [
+      {
+        "id": "53-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 23,
+        "sku": "SKU-53-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "home"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 54,
+    "name": "Plant Stand",
+    "price": 34.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587387119725-9d6bac0f22fb"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587387119725-9d6bac0f22fb",
+    "category": "home",
+    "description": "Modern bamboo plant stand",
+    "rating": 4.7,
+    "reviews": 89,
+    "variants": [
+      {
+        "id": "54-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 48,
+        "sku": "SKU-54-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "home"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 55,
+    "name": "Travel Pillow",
+    "price": 24.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1590155393144-acf96da2c3b6"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1590155393144-acf96da2c3b6",
+    "category": "travel",
+    "description": "Memory foam neck support travel pillow",
+    "rating": 4.5,
+    "reviews": 167,
+    "variants": [
+      {
+        "id": "55-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 28,
+        "sku": "SKU-55-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "travel"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 56,
+    "name": "Desk Fan",
+    "price": 29.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587164235400-b8a632d1c2fb"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587164235400-b8a632d1c2fb",
+    "category": "appliances",
+    "description": "USB-powered desk fan with adjustable speed",
+    "rating": 4.6,
+    "reviews": 123,
+    "variants": [
+      {
+        "id": "56-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 18,
+        "sku": "SKU-56-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "appliances"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 57,
+    "name": "Phone Case",
+    "price": 19.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589756823695-278bc923f962"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589756823695-278bc923f962",
+    "category": "accessories",
+    "description": "Shockproof phone case with card holder",
+    "rating": 4.7,
+    "reviews": 289,
+    "variants": [
+      {
+        "id": "57-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 13,
+        "sku": "SKU-57-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "accessories"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 58,
+    "name": "Tea Kettle",
+    "price": 44.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9",
+    "category": "appliances",
+    "description": "Electric tea kettle with temperature control",
+    "rating": 4.8,
+    "reviews": 156,
+    "variants": [
+      {
+        "id": "58-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 32,
+        "sku": "SKU-58-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "appliances"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 59,
+    "name": "Cutting Board",
+    "price": 39.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1589923188900-85e86f78f628"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1589923188900-85e86f78f628",
+    "category": "kitchen",
+    "description": "Large bamboo cutting board with juice groove",
+    "rating": 4.6,
+    "reviews": 198,
+    "variants": [
+      {
+        "id": "59-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 46,
+        "sku": "SKU-59-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "kitchen"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 60,
+    "name": "Bike Lock",
+    "price": 29.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587385789097-0197a7fbd179"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587385789097-0197a7fbd179",
+    "category": "outdoor",
+    "description": "Heavy-duty U-lock with cable",
+    "rating": 4.7,
+    "reviews": 145,
+    "variants": [
+      {
+        "id": "60-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 29,
+        "sku": "SKU-60-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "outdoor"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 61,
+    "name": "Wall Clock",
+    "price": 34.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587854692152-cbe660dbde88"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88",
+    "category": "home",
+    "description": "Modern minimalist wall clock",
+    "rating": 4.5,
+    "reviews": 167,
+    "variants": [
+      {
+        "id": "61-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 9,
+        "sku": "SKU-61-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "home"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 62,
+    "name": "Hand Mixer",
+    "price": 49.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1578598336003-1514a96268a0"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1578598336003-1514a96268a0",
+    "category": "appliances",
+    "description": "5-speed electric hand mixer",
+    "rating": 4.6,
+    "reviews": 189,
+    "variants": [
+      {
+        "id": "62-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 20,
+        "sku": "SKU-62-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "appliances"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 63,
+    "name": "Lunch Box",
+    "price": 24.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587049633312-d628ae50a8ae"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587049633312-d628ae50a8ae",
+    "category": "kitchen",
+    "description": "Insulated stainless steel lunch box",
+    "rating": 4.7,
+    "reviews": 234,
+    "variants": [
+      {
+        "id": "63-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 26,
+        "sku": "SKU-63-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "kitchen"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 64,
+    "name": "Webcam",
+    "price": 69.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1587826154528-f1adec0a4653"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587826154528-f1adec0a4653",
+    "category": "electronics",
+    "description": "1080p webcam with microphone",
+    "rating": 4.8,
+    "reviews": 178,
+    "variants": [
+      {
+        "id": "64-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 37,
+        "sku": "SKU-64-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "electronics"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 65,
+    "name": "Shower Curtain",
+    "price": 29.99,
+    "comparePrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+    "category": "home",
+    "description": "Waterproof fabric shower curtain with hooks",
+    "rating": 4.5,
+    "reviews": 156,
+    "variants": [
+      {
+        "id": "65-قياسي-قياسي",
+        "color": "قياسي",
+        "colorHex": "#cccccc",
+        "size": "قياسي",
+        "stock": 52,
+        "sku": "SKU-65-قي-قياسي"
+      }
+    ],
+    "tags": [
+      "home"
+    ],
+    "isActive": true,
+    "createdAt": "2024-01-01"
+  }
+]
